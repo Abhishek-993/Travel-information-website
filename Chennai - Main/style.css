@@ -1,0 +1,625 @@
+/*Google Fonts library */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;1,200&family=Vollkorn:ital,wght@1,500&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+html,
+body {
+  margin: 0%;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+html{
+    font-size: 62.5%;
+    overflow-x: hidden;
+    scroll-padding-top: 6rem;
+    scroll-behavior: smooth;
+}
+
+* {
+    font-family: 'Montserrat';
+    margin: 0; padding: 0;
+    box-sizing: border-box;
+    text-transform: capitalize;
+    outline: none; border: none;
+    text-decoration: none;
+    transition: all .2s linear;
+    color: white;
+   }
+
+
+
+/*  Global Classes  */
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+.flex-row {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  color: black;
+}
+
+ul {
+  list-style-type: none;
+}
+
+h1 {
+  font-family: "Acme", sans-serif;
+  font-size: 2.5rem;
+}
+
+h3 {
+  font-family: "Mulish", sans-serif;
+  font-size: 1rem;
+}
+
+button.btn {
+  border: none;
+  border-radius: 2rem;
+  padding: 1rem 3rem;
+  font-size: 1rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+span {
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  /* margin: 0 5vw; */
+}
+
+.text-gray {
+  color: black;
+}
+
+p {
+  font-family: "Acme", sans-serif;
+  color: gray;
+}
+
+/*  Navbar */
+
+
+/*    Main Section- Title   */
+
+main .title {
+  background-image: url(P.Image/bgc.jpg);
+  background-size: cover;
+  height: 110vh;
+  display: flex;
+  justify-content: center;
+  padding: 400px;
+}
+
+main .title .title-background {
+  padding-top: 12rem;
+  text-align: center;
+  color: Black;
+}
+
+main .title h1,
+h3 {
+  margin: 0.6rem;
+  font-size: 10vw;
+  font-family: 'Montserrat';
+}
+
+main .title .btn {
+  margin: 1.9rem;
+  background-image: linear-gradient(to top, #133056 0%, #7fa6c4 100%);
+}
+
+main .title .btn:hover {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+}
+
+/*    Main Section- Carousel   */
+
+main .blogg {
+  /* background: url(P.Image/abstract.png); */
+  background-color: #000000;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 100vh;
+  width: 100%;
+  background-size: 100%;
+}
+
+main .blogg .blogg-post {
+  padding-top: 6rem;
+}
+
+main .blogg-post .blogg-content {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  width: 80%;
+  margin: 3rem 2rem;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+  border: 5px solid white;
+}
+
+main .blogg-content .blogg-title {
+  padding: 1.5rem 2rem;
+}
+
+h3 {
+  font-family: "Helvetica Neue", sans-serif;
+  font-size: 3.5rem;
+  margin: 0.2rem 0;
+}
+
+h5 {
+  font-family: "Trebuchet MS", "Lucida Sans", Arial;
+  font-size: 1.5rem;
+  margin: 1rem 0;
+}
+
+main .blogg-content span {
+  display: block;
+}
+
+.owl-theme .owl-nav[class*="owl-"]:hover {
+  background: transparent;
+  color: black;
+  size: 2rem;
+}
+
+/*      Site details Section       */
+
+main .site-content {
+  display: grid;
+  grid-template-columns: 70% 30%;
+  background-color: #000000;
+  padding: 0 5vw;
+}
+
+main .post-content {
+  width: 100%;
+}
+
+main .site-content .post-content > .post-image,
+.post-title {
+  padding: 0 2rem 5rem 2rem;
+  position: relative;
+  font-size: 3rem;
+}
+
+
+main .site-content .post-content > .post-image .post-info {
+  background: #5a9bf1;
+  padding: 2rem;
+  position: absolute;
+  bottom: 0%;
+  left: 20vw;
+  border-radius: 3rem;
+}
+
+main .site-content .post-content > .post-image > div {
+  overflow: hidden;
+}
+
+main .site-content .post-content > .post-image .img {
+  width: 100%;
+  transition: all 1s ease;
+}
+
+main .site-content .post-content > .post-image .img:hover {
+  transform: scale(1.3);
+}
+
+main .post-content .post-title a {
+  font-family: "Dela Gothic One", sans-serif;
+  font-weight: 100;
+  font-size: 2rem;
+}
+
+.site-content .post-content .post-title .post-btn {
+  border-radius: 0;
+  padding: 0.7rem 1.5rem;
+  background: #5a9bf1;
+}
+
+.site-content .turnpage {
+  justify-content: center;
+  color: gray;
+  margin: 4rem 0;
+}
+
+.site-content .turnpage a {
+  padding: 0.6rem 0.9rem;
+  border-radius: 2rem;
+  margin: 0 0.3rem;
+  font-family: "Lucida Grande", Verdana, sans-serif;
+}
+
+.site-content .turnpage .page {
+  background: rgb(37, 36, 36);
+  color: white;
+}
+
+/*     Sidebar Contents     */
+
+.side-content > .sidebar .category-list {
+  font-family: "Courier New", Courier, monospace;
+}
+
+.site-content > .sidebar .category-list .list-items {
+  background: #3f86e4d9;
+  padding: 0.7rem 1rem;
+  margin: 0.8rem 0;
+  border-radius: 3rem;
+  width: 70%;
+  display: flex;
+  padding-left: 1.7rem;
+}
+
+h2 {
+  font-family: "Lucida Sans", sans-serif;
+}
+
+.site-content > .sidebar .category-list .list-items a {
+  color: black;
+}
+
+.site-content .sidebar .mostvisited-posts .post-content {
+  padding: 1rem 0;
+}
+
+.site-content .sidebar .mostvisited-posts h2 {
+  padding-top: 8rem;
+}
+
+.site-content .sidebar .mostvisited-posts .post-info {
+  padding: 0.4rem 0.1rem !important;
+  bottom: 0rem !important;
+  left: 1.5rem !important;
+  border-radius: 0rem !important;
+  background: rgb(236, 236, 236) !important;
+}
+
+.site-content .sidebar .mostvisited-posts .post-title a {
+  font-size: 1rem;
+  font-family: "Dela Gothic One", sans-serif;
+  font-weight: 600;
+}
+
+.site-content .sidebar .most-searched-tags {
+  padding: 8rem 0;
+}
+
+.site-content .sidebar .most-searched-tags .tag .name {
+  background: #3f86e4d9;
+  padding: 0.6rem 1rem;
+  padding-left: 1rem;
+  border-radius: 3rem;
+  margin: 0.6rem 0.8rem;
+}
+
+/*    footer     */
+
+footer.footer {
+  height: 100%;
+  background: rgb(24, 22, 22);
+  position: relative;
+}
+
+footer.footer .container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+footer.footer .container > div {
+  flex-grow: 1;
+  flex-basis: 0;
+  padding: 3rem 1rem;
+}
+
+footer.footer .container h2 {
+  color: white;
+}
+
+footer.footer .newsletter .element {
+  background: black;
+  display: inline-block;
+}
+
+footer.footer .newsletter .element input {
+  padding: 0.5rem 0.7rem;
+  border: none;
+  background: transparent;
+  color: white;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 1rem;
+  width: 90%;
+}
+
+footer.footer .instagram div > img {
+  display: inline-block;
+  width: 25%;
+  height: 50%;
+  margin: 0.3rem 0.4rem;
+}
+
+footer.footer .follow div i {
+  color: white;
+  padding: 0 0.4rem;
+}
+
+footer.footer .right {
+  font-family: "Lucida Sans", sans-serif;
+  justify-content: center;
+}
+
+footer.footer .right h4 a {
+  color: white;
+}
+
+footer.footer .right h4 {
+  color: rgb(68, 63, 63);
+}
+/*       Viewport is less than or equal to 1130px      */
+
+@media only screen and (max-width: 1130px) {
+  .site-content .post-content > .post-image .post-info {
+    left: 2rem !important;
+    bottom: 1.2rem !important;
+    border-radius: 0% !important;
+  }
+  .site-content .sidebar .mostvisited-posts .post-info {
+    display: none !important;
+  }
+  footer.footer .container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/*  -x-  Viewport is less than or equal to 1130px  -x- */
+
+/*       Viewport is less than or equal to 750px      */
+
+@media only screen and (max-width: 750px) {
+  .nav .nav-menu,
+  .nav .nav-items {
+    flex-direction: column;
+  }
+
+  .nav .toggle-collapse {
+    display: initial;
+  }
+
+  main .site-content {
+    grid-template-columns: 100%;
+  }
+
+  footer.footer .container {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+/*  -x-  Viewport is less than or equal to 750px  -x- */
+
+/*       Viewport is less than or equal to 520px      */
+
+@media only screen and (max-width: 520px) {
+  main .blogg {
+    height: 125vh;
+  }
+
+  .site-content .post-content > .post-image .post-info {
+    display: none;
+  }
+
+  footer.footer .container > div {
+    padding: 1rem 0.9rem !important;
+  }
+
+  footer .right {
+    padding: 0 1.4rem;
+    text-align: center;
+  }
+
+  nav .toggle-collapse {
+    width: 80% !important;
+  }
+}
+
+/*  -x-  Viewport is less than or equal to 520px  -x- */
+
+
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@200;300;400;600;700&display=swap');
+
+:root{
+ --orange: #ffa500;
+}
+
+
+
+*::selection {
+ background: var(--orange);
+ color: #fff;
+}
+
+
+.heading {
+ text-align: center;
+ padding: 2.5rem 0;
+
+}
+
+.heading span {
+ font-size: 3.5rem;
+ background: rgba(255, 165, 0, .2);
+ color: var(--orange);
+ border-radius: .5rem;
+ padding: .2rem 1rem;
+}
+
+.heading span.space {
+ background: none;
+}
+
+.btn {
+ display: inline-block;
+ margin-top: 1rem;
+ background: var(--orange);
+ color: #fff;
+ padding: .8rem 3rem;
+ border: .2rem solid var(--orange);
+ cursor: pointer;
+ font-size: 1.7rem;
+}
+
+.btn:hover {
+ background: rgba(255, 165, 0, .2);
+ color: var(--orange);
+}
+
+header {
+ position: fixed;
+ top: 0; left: 0; right: 0;
+ background: #000000;
+ z-index: 1000;
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ padding: 2rem 9%;
+}
+
+header .logo {
+ font-size: 2.5rem;
+ font-weight: bolder;
+ color: #fff;
+ text-transform: uppercase;
+}
+
+header .logo span {
+ color: var(--orange);
+}
+
+header .navbar a {
+ color: #fff;
+ font-size: 2rem;
+ margin: 0.8rem;
+}
+
+header .navbar a:hover {
+ color: var(--orange);
+}
+
+header .icons i {
+ font-size: 2.5rem;
+ color: #fff;
+ cursor: pointer;
+ margin-right: 2rem;
+}
+
+header .icons i:hover {
+ color: var(--orange);
+}
+
+header .search-bar-container {
+ position: absolute;
+ top: 100%; left: 0; right: 0;
+ padding: 1.5rem 2rem;
+ background: #333;
+ border-top: .1rem solid rgba(255,255,255,.2);
+ display: flex;
+ align-items: center;
+ z-index: 1001;
+ clip-path: polygon(0 0,100% 0, 100% 0, 0 0);
+}
+
+
+header .search-bar-container.active {
+ clip-path: polygon(0 0,100% 0, 100% 100%, 0 100%);
+}
+
+
+header .search-bar-container #search-bar {
+ width: 100%;
+ padding: 1rem;
+ text-transform: none;
+ color: #333;
+ font-size: 1.7rem;
+ border-radius: .5rem;
+}
+
+header .search-bar-container label {
+color: #fff;
+cursor: pointer;
+font-size: 3rem;
+margin-left: 1.5rem;
+}
+
+header .search-bar-container label:hover {
+ color: var(--orange);
+}
+
+
+
+
+#menu-bar {
+ color: #fff;
+ border: .1rem solid #fff;
+ border-radius: .5rem;
+ font-size: 3rem;
+ padding: .5rem 1.2rem;
+ cursor: pointer;
+ display: none;
+}
+
+
+
+
+
+
+
+
+
+
+#cursor {
+  height: 20px;
+  width: 20px;
+  background-color: #95c11e;
+  border-radius: 50%;
+  position: fixed;
+  z-index: 99;
+  transition: all linear 0.1s;
+}
+
+#cursor-blur {
+  height: 500px;
+  width: 500px;
+  background-color: rgba(150, 193, 30, 0.3);
+  border-radius: 50%;
+  position: fixed;
+  filter: blur(80px);
+  z-index: 9;
+  transition: all linear 0.4s;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

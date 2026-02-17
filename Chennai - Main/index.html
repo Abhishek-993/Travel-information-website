@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Discover India</title>
+    <!--JQuery cdn-->
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.min.js"
+      integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+      crossorigin="anonymous"
+    ></script>
+
+    <!--OwlCarousel cdn-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+      integrity="sha512-tS3S5qG0BlhnQROyJXvNjeEM4UpMXHrQfTGmbQ1gKmelCxlSEBUaxhRBj/EFTzpbP4RVSrpEikbmdJobCvhE3g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
+      integrity="sha512-sMXtMNL1zRzolHYKEujM2AqCLUR9F2C4/05cdbxjjLSRvMQIciEPCQZo++nk7go3BtSuK9kfa/s+a4f4i5pLkw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!--AOS library-->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <!--FontAwsome cdn-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+      integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!--Linking css file-->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div id="cursor"></div>
+    <div id="cursor-blur"></div>
+    <!----------------------Navigation---------------->
+    <header>
+      <div id="menu-bar" class="fas fa-bars"></div>
+
+      <a href="#" class="logo"><span>D</span>iscover India</a>
+
+      <nav class="navbar">
+        <a href="../Main Page/index.html">home</a>
+        <a href="#packages">places</a>
+        <a href="#gallery">gallery</a>
+        <a href="#contact">contact</a>
+      </nav>
+
+      <div class="icons">
+        <i class="fas fa-search" id="search-btn"></i>
+        <i class="fas fa-user" id="login-btn"></i>
+      </div>
+
+      <form action="" class="search-bar-container">
+        <input type="search" id="search-bar" placeholder="search here..." />
+        <label for="search-bar" class="fas fa-search"></label>
+      </form>
+    </header>
+    <!----------xx----------Navigation--------xx------>
+
+    <!-------------Main Section--------------->
+    <main>
+      <!--Title Section-->
+      <section class="title">
+        <div class="title-background" data-aos="fade-up" data-aos-delay="100">
+          
+          <h1>CHENNAI</h1>
+          
+        </div>
+      </section>
+      <!--x--Title Section--x-->
+
+      <!--Carousel Section-->
+      <section>
+        <div class="blogg">
+          <div class="container">
+            <div class="owl-carousel owl-theme blogg-post">
+              <div
+                class="blogg-content"
+                data-aos="fade-right"
+                data-aos-delay="200"
+              >
+                <img src="P.Image/PIC1.jpg" height="400px" width="200px" alt="post 1" />
+                <div class="blogg-title">
+                  <h3 style="font-size: 2.8rem;">Arulmigu Thiruvallikeni Parthasarathy Temple</h3>
+                  <h5>
+                    Close to Marina Beach, yet another architectural wonder from the 8th century. 
+                  </h5>
+                  
+                </div>
+              </div>
+              <div
+                class="blogg-content"
+                data-aos="fade-in"
+                data-aos-delay="200"
+              >
+                <img src="P.Image/PIC2.jpg" height="400px" width="200px" alt="post 2" />
+                <div class="blogg-title">
+                  <h3>Express Avenue Mall</h3>
+                  <h5>
+                    Chennai’s finest destination for Fashion, Lifestyle & Entertainment. Welcome to a futuristic shopping experience.
+                  </h5>
+                  
+                </div>
+              </div>
+              <div
+                class="blogg-content"
+                data-aos="fade-left"
+                data-aos-delay="200"
+              >
+                <img src="P.Image/PIC3.jpg" height="400px" width="200px" alt="post 3" />
+                <div class="blogg-title">
+                  <h3>Marina Beach</h3>
+                  <h5>
+                    This expansive beach is Chennai's most famous tourist attraction, though the undercurrent is too strong for all but the strongest swimmers
+                  </h5>
+                  
+                </div>
+              </div>
+              <div class="blogg-content">
+                <img
+                  src="P.Image/PIC4.png "
+                  alt="post 4"
+                  data-aos="fade-right"
+                  data-aos-delay="200"
+                  height="400px" width="200px"
+                />
+                <div class="blogg-title">
+                  <h3>Vadapalani Murugan Temple</h3>
+                  <h5>
+                    The temple is known for its intricate architecture, colourful gopurams (temple towers), and vibrant sculptures, making it a must-visit destination.
+                  </h5>
+                  
+                </div>
+              </div>
+              <div class="blogg-content">
+                <img src="P.Image/PIC5.jpg" alt="post 5" height="400px" width="200px" />
+                <div class="blogg-title">
+                  <h3>ISKCON Chennai</h3>
+                  <h5>
+                    The deities worshipped in the temple include those of Radha Krishna Lalita Vishaka, Jagannath Baladev Subhadra, and Sri Sri Nitai Gauranga.
+                  </h5>
+                  
+                </div>
+              </div>
+              <div class="blogg-content">
+                <img src="P.Image/PIC6.jpg" alt="post 6" height="400px " width="200px" />
+                <div class="blogg-title">
+                  <h3>Kamakshi Amman Temple</h3>
+                  <h5>
+                    The Kamakshi Amman Temple, also known as Kamakoti Nayaki Kovil,[citation needed] is a Hindu temple dedicated to the goddess Kamakshi.
+                  </h5>
+                  
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--x--Carousel Section--x-->
+
+      <!--Site details Section-->
+
+      <section class="container">
+        <div class="site-content">
+          <div class="posts">
+            <div
+              class="post-content"
+              data-aos="fade-zoom-in"
+              data-aos-delay="200"
+            >
+              <div class="post-image">
+                <div>
+                  <img src="P.Image/PIC1.jpg" class="img" alt="1st Blog" />
+                </div>
+              </div>
+              <div class="post-title">
+                <a href="#" style="font-size: 5rem; font-family: Montserrat; color: white; font-weight: bolder;">1) ARULMIGU THIRUVALLIKENI PARTHASARATHY TEMPLE</a>
+                <p style="color:beige; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-size: 2.5rem;" >
+                  Arulmigu Thiruvallikeni Parthasarathy Temple, commonly known as Parthasarathy Temple, is a historic Hindu temple dedicated to Lord Krishna, located in the Thiruvallikeni area of Chennai, Tamil Nadu, India. This temple is one of the oldest in the city and holds significant religious and cultural importance. It is known for its exquisite architecture, intricate carvings, and rich history. The temple primarily worships Lord Parthasarathy, a form of Lord Krishna depicted as the charioteer of Arjuna in the Mahabharata, and also houses several other deities, including versions of Lord Vishnu and his consorts. The architecture is a fine example of Dravidian style, characterized by towering gopurams (gateway towers), vibrant sculptures, and spacious courtyards. The main sanctum features a majestic idol of Lord Krishna, depicted with a flute and adorned with traditional jewelry. The temple celebrates various festivals with great enthusiasm, including Vaikuntha Ekadasi, Panguni Uthiram, and Krishna Jayanti, attracting thousands of devotees. 
+
+                  <br> <br>
+
+                  The temple is approximately 4 kilometers from Chennai Railway Station, making it easily accessible via public transport, including auto-rickshaws and buses, with a travel time of around 15-20 minutes by car. It is also about 18 kilometers from Chennai International Airport, which translates to a travel time of around 30-40 minutes by car, with taxis and ride-sharing services readily available for direct transportation to the temple.
+                </p>
+                
+              </div>
+            </div>
+            <hr />
+            <div
+              class="post-content"
+              data-aos="fade-zoom-in"
+              data-aos-delay="200"
+            >
+              <div class="post-image">
+                <div>
+                  <img src="P.Image/PIC2.jpg" class="img" alt="2nd Blog" />
+                </div>
+                
+              </div>
+              <div class="post-title">
+                <a href="#" style="font-size: 5rem; font-family: Montserrat; color: white; font-weight: bolder;">2) EXPRESS AVENUE MALL</a>
+                <p style="color:beige; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-size: 2.5rem;">
+                  It is a popular shopping and entertainment destination located in the heart of Chennai, Tamil Nadu, India. This multi-level mall offers a wide range of retail stores, from international brands to local boutiques, catering to diverse shopping preferences. In addition to shopping, the mall features numerous dining options, including fast food outlets, cafes, and fine dining restaurants, making it a perfect spot for food enthusiasts. The mall is also equipped with entertainment facilities, including a multiplex cinema and gaming zones, providing a complete experience for visitors. With its modern architecture and vibrant atmosphere, EXPRESS AVENUE MALL has become a favorite hangout place for families, friends, and tourists alike. <br> <br>
+
+                  The mall is conveniently located approximately 10 kilometers from Chennai Railway Station, which translates to a travel time of around 20-25 minutes by car, depending on traffic conditions. It is also about 14 kilometers from Chennai International Airport, with a travel time of approximately 30-40 minutes by car, making it easily accessible for both locals and travelers.
+                </p>
+              
+              </div>
+            </div>
+            <hr />
+            <div
+              class="post-content"
+              data-aos="fade-zoom-in"
+              data-aos-delay="200"
+            >
+              <div class="post-image">
+                <div>
+                  <img src="P.Image/PIC3.jpg" class="img" alt="3rd Blog" />
+                </div>
+                
+              </div>
+              <div class="post-title">
+                <a href="#" style="font-size: 5rem; font-family: Montserrat; color: white; font-weight: bolder;"
+                  >3) MARINA BEACH
+                </a>
+                <p style="color:beige; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-size: 2.5rem;">
+                  MARINA BEACH is a famous natural urban beach located along the eastern coastline of Chennai, Tamil Nadu, India. Stretching over 13 kilometers, it is one of the longest urban beaches in the world and serves as a popular destination for both locals and tourists. The beach is known for its golden sands, vibrant atmosphere, and stunning views of the Bay of Bengal. Visitors can enjoy various activities such as beach sports, horse riding, and leisurely walks along the shore, especially during the early morning and late evening hours. The beach is also lined with numerous food stalls and vendors offering local snacks and delicacies, making it a delightful spot for food lovers. Additionally, MARINA BEACH is home to several notable landmarks, including the iconic Marina Lighthouse and various memorials, adding to its cultural significance. <br> <br>
+
+                  The beach is located approximately 5 kilometers from Chennai Railway Station, making it easily accessible by auto-rickshaws, buses, and taxis, with a travel time of around 15-20 minutes by car. It is also about 18 kilometers from Chennai International Airport, with a travel time of approximately 30-40 minutes by car, allowing visitors to enjoy the scenic beauty of the beach with ease.
+                </p>
+                
+              </div>
+            </div>
+            <hr />
+            <div
+              class="post-content"
+              data-aos="fade-zoom-in"
+              data-aos-delay="200"
+            >
+              <div class="post-image">
+                <div>
+                  <img src="P.Image/PIC4.png" class="img" alt="4th Blog" />
+                </div>
+                
+              </div>
+              <div class="post-title">
+                <a href="#" style="font-size: 5rem; font-family: Montserrat; color: white; font-weight: bolder;"
+                  >4) VADAPALANI MURUGAN TEMPLE</a
+                >
+                <p style="color:beige; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-size: 2.5rem;">
+                  VADAPALANI MURUGAN TEMPLE is a renowned Hindu temple located in the Vadapalani area of Chennai, Tamil Nadu, India. Dedicated to Lord Murugan, the temple is one of the most visited places of worship in the city, drawing devotees from across the region. The temple is known for its beautiful architecture, vibrant sculptures, and intricate carvings that reflect traditional South Indian temple design. The presiding deity, Lord Murugan, is depicted in his warrior form, and the temple also features shrines for other deities, including Lord Shiva and Goddess Parvati. VADAPALANI MURUGAN TEMPLE is especially popular for conducting weddings, as many believe that prayers offered here bring blessings for a happy married life. The temple is a hub of activity during festivals like Thaipusam and Panguni Uthiram, when thousands of devotees gather to celebrate. <br> <br>
+
+                  The temple is approximately 10 kilometers from Chennai Railway Station, making it easily reachable by car, auto-rickshaws, and public transport, with a travel time of around 20-25 minutes depending on traffic. It is also about 12 kilometers from Chennai International Airport, with a travel time of around 25-30 minutes, making it convenient for both local and out-of-town devotees to visit.
+                </p>
+                
+              </div>
+            </div>
+            <hr />
+            <div
+              class="post-content"
+              data-aos="fade-zoom-in"
+              data-aos-delay="200"
+            >
+              <div class="post-image">
+                <div>
+                  <img src="P.Image/PIC5.jpg" class="img" alt="5th Blog" />
+                </div>
+                
+              </div>
+              <div class="post-title">
+                <a href="#" style="font-size: 5rem; font-family: Montserrat; color: white; font-weight: bolder;"
+                  >5) ISKCON CHENNAI</a
+                >
+                <p style="color:beige; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-size: 2.5rem;">
+                  ISKCON CHENNAI, also known as the Sri Sri Radha Krishna Temple, is a major Hindu temple located in the southern outskirts of Chennai, Tamil Nadu, India. Dedicated to Lord Krishna and Radha, the temple is a part of the International Society for Krishna Consciousness (ISKCON) and serves as a spiritual and cultural center for devotees of Lord Krishna. The temple's architecture is grand, featuring a stunning white facade with intricate carvings, and a beautifully adorned deity of Lord Krishna and Radha. The peaceful ambiance and serene surroundings make it an ideal place for meditation, prayer, and spiritual retreats. ISKCON CHENNAI also hosts various religious and cultural events, including daily arati (prayer) sessions, kirtans (devotional songs), and Bhagavad Gita discourses. The temple is especially vibrant during festivals like Janmashtami, Radhashtami, and Holi, drawing large crowds of devotees and visitors. The complex also includes a vegetarian restaurant, Govinda's, serving sattvic meals, and a gift shop offering spiritual literature and devotional items. <br> <br>
+
+                  ISKCON CHENNAI is located approximately 20 kilometers from Chennai Railway Station, with a travel time of around 40-45 minutes by car, depending on traffic conditions. It is also about 15 kilometers from Chennai International Airport, with a travel time of approximately 30-35 minutes by car, making it accessible for both local devotees and international visitors.
+                </p>
+                
+              </div>
+            </div>
+            
+          </div>
+          <aside class="sidebar">
+            
+             
+            <div class="mostvisited-posts">
+              <h2 style="margin-left: 20px; font-size: 2rem;">Other Cities</h2>
+              <div class="post-content" data-aos="flip-up" data-aos-delay="200">
+                <div class="post-image">
+                  <div>
+                    <img
+                      src="P.Image/11.jpg"
+                      class="img"
+                      alt="sidepost"
+                    />
+                  
+                </div>
+                
+              </div>
+              <div class="post-content" data-aos="flip-up" data-aos-delay="300">
+                <div class="post-image">
+                  <div>
+                    <img
+                      src="P.Image/12.jpg"
+                      class="img"
+                      alt="sidepost"
+                    />
+                  </div>
+                  
+                </div>
+                
+              </div>
+              <div class="post-content" data-aos="flip-up" data-aos-delay="400">
+                <div class="post-image">
+                  <div>
+                    <img
+                      src="P.Image/13.jpg"
+                      class="img"
+                      alt="sidepost"
+                    />
+                  </div>
+                  
+                </div>
+                
+              </div>
+              <div class="post-content" data-aos="flip-up" data-aos-delay="500">
+                <div class="post-image">
+                  <div>
+                    <img
+                      src="P.Image/14.jpg"
+                      class="img"
+                      alt="sidepost"
+                    />
+                  </div>
+                  
+                </div>
+                
+              </div>
+              <div class="post-content" data-aos="flip-up" data-aos-delay="600">
+                <div class="post-image">
+                  <div>
+                    <img
+                      src="P.Image/15.jpg"
+                      class="img"
+                      alt="sidepost"
+                    />
+                  </div>
+                  
+                </div>
+                
+              </div>
+            </div>
+            
+            </div>
+          </aside>
+        </div>
+      </section>
+      <!--x--Site details Section--x-->
+    </main>
+    <!-----xx------Main Section-------xx------>
+    <!--JQuery library file-->
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+      integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+
+    <!--Owl-Carousel JS file-->
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"
+      integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+
+    <!--Linking  AOS JS file-->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+    <!--Linking JS file-->
+    <script src="./main.js"></script>
+  </body>
+</html>
